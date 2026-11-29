@@ -184,12 +184,15 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=AlexAlkhatib&hide_border=true&include_all_commits=false&count_private=false&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7&icon_color=2E9BFF" alt="Statistiques GitHub d'Alex Alkhatib"/>
-<img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AlexAlkhatib&layout=compact&langs_count=8&hide_border=true&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7" alt="Langages les plus utilisés"/>
+<img width="70%" src="https://github-readme-stats.shion.dev/api?username=AlexAlkhatib&hide_border=true&include_all_commits=false&count_private=false&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7&icon_color=2E9BFF" alt="Statistiques GitHub d'Alex Alkhatib"/>
 
 <br/><br/>
 
-<img width="60%" src="https://streak-stats.demolab.com/?user=AlexAlkhatib&hide_border=true&background=06122B&stroke=12325C&ring=66D9FF&fire=2E9BFF&currStreakNum=FFFFFF&currStreakLabel=66D9FF&sideNums=FFFFFF&sideLabels=D6E6F7&dates=7A93B0" alt="Série de contributions"/>
+<img width="70%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AlexAlkhatib&layout=compact&langs_count=8&hide_border=true&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7" alt="Langages les plus utilisés"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=AlexAlkhatib&hide_border=true&background=06122B&stroke=12325C&ring=66D9FF&fire=2E9BFF&currStreakNum=FFFFFF&currStreakLabel=66D9FF&sideNums=FFFFFF&sideLabels=D6E6F7&dates=7A93B0" alt="Série de contributions"/>
 
 </div>
 
@@ -215,6 +218,6 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 <br/>
 
-⭐️ Merci de votre visite — n'hésitez pas à explorer mes dépôts.
+⭐️ Merci de votre visite - n'hésitez pas à explorer mes dépôts.
 
 </div>
