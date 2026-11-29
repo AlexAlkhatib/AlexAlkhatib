@@ -33,7 +33,7 @@ Je m'intéresse particulièrement au **développement logiciel**, au **traitemen
 
 ## ✨ Au cours de mon parcours
 
-> J'ai travaillé sur des projets mêlant
+J'ai travaillé sur des projets mêlant
 
 - **Développement Full-Stack**
 - **Conception d'API et d'architectures logicielles**
@@ -43,11 +43,13 @@ Je m'intéresse particulièrement au **développement logiciel**, au **traitemen
 
 ## 🎯 Ce qui me motive
 
-> Mettre mes compétences techniques au service de projets à impact réel, qu'ils soient publics, scientifiques ou technologiques.
+Mettre mes compétences techniques au service de projets à impact réel, qu'ils soient publics, scientifiques ou technologiques.
 
 ## 💡 Curieux et rigoureux
 
-> J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions adaptées aux spécificités de chaque projet.
+J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions adaptées aux spécificités de chaque projet.
+
+<br/>
 
 <div align="center">
 
