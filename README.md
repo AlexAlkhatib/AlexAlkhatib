@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06122B,40:0A5CFF,100:66D9FF&height=230&section=header" width="100%" alt="Header"/>
+<img src="alex_alkhatib_animation.svg"/>
 
 <br/>
 
