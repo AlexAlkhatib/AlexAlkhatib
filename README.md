@@ -217,6 +217,6 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 <br/>
 
-⭐️ Merci de votre visite - n'hésitez pas à explorer mes dépôts.
+⭐️ Merci de votre visite · n'hésitez pas à explorer mes dépôts.
 
 </div>
