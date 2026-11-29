@@ -1,52 +1,65 @@
-# 👋 Bonjour, je suis
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     ALEX ALKHATIB · PROFILE README — ÉDITION NÉON BLEU
+     Palette : bleu électrique #0066FF · azur #2E9BFF · bleu glacé #66D9FF
+     Fond : nuit bleue #06122B
+     ═══════════════════════════════════════════════════════════════════════════ -->
 
-<br><br>
-<img src="alex_alkhatib_animation.svg"/>
-<br><br>
+<div align="center">
 
-Ingénieur en informatique spécialisé en Intelligence Artificielle, passionné par la conception de solutions innovantes et performantes.
-<br><br>
-Je m’intéresse particulièrement au développement logiciel, au traitement et à la visualisation des données, ainsi qu’à l’automatisation intelligente des systèmes.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06122B,40:0A5CFF,100:66D9FF&height=230&section=header&text=Alex%20Alkhatib&fontSize=72&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Alex Alkhatib"/>
 
-<br><br>
+<br/><br/>
 
-## ✨ Au cours de mon parcours, j’ai travaillé sur des projets mêlant
+<a href="https://alexalkhatib.github.io"><img src="https://img.shields.io/badge/Portfolio-%230066FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/alex-alkhatib-info"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://youtube.com/@alexalkhatib"><img src="https://img.shields.io/badge/YouTube-%230A84FF?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://github.com/AlexAlkhatib"><img src="https://img.shields.io/badge/GitHub-%2366D9FF?style=for-the-badge&logo=github&logoColor=%2306101F" alt="GitHub"/></a>
 
-* Développement Full-Stack
-* Conception d’API et d’architectures logicielles
-* Machine Learning et analyse de données
-* Structuration et optimisation de bases de données
-* Méthodologies Agile et bonnes pratiques de développement
+<br/>
 
-<br><br>
+<img src="https://komarev.com/ghpvc/?username=AlexAlkhatib&label=Vues%20du%20profil&color=0066FF&style=for-the-badge" alt="Vues du profil"/>
+
+</div>
+
+<img src="assets/neon-divider.svg" width="100%" alt=""/>
+
+## 👋 Bonjour, je suis Alex
+
+**Ingénieur en informatique spécialisé en Intelligence Artificielle**, passionné par la conception de solutions innovantes et performantes.
+
+Je m'intéresse particulièrement au **développement logiciel**, au **traitement et à la visualisation des données**, ainsi qu'à l'**automatisation intelligente des systèmes**.
+
+<img src="assets/neon-divider.svg" width="100%" alt=""/>
+
+## ✨ Au cours de mon parcours
+
+> J'ai travaillé sur des projets mêlant
+
+- **Développement Full-Stack**
+- **Conception d'API et d'architectures logicielles**
+- **Machine Learning et analyse de données**
+- **Structuration et optimisation de bases de données**
+- **Méthodologies Agile et bonnes pratiques de développement**
 
 ## 🎯 Ce qui me motive
 
-Mettre mes compétences techniques au service de projets à impact réel, qu’ils soient publics, scientifiques ou technologiques.
-
-<br><br>
+> Mettre mes compétences techniques au service de projets à impact réel, qu'ils soient publics, scientifiques ou technologiques.
 
 ## 💡 Curieux et rigoureux
 
-J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutions adaptées aux spécificités de chaque projet.
+> J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions adaptées aux spécificités de chaque projet.
 
-<br><br>
+<div align="center">
 
-**♟ Amateur d’échecs, passionné de lecture et toujours en apprentissage continu.**
+**♟ Amateur d'échecs · 📚 Passionné de lecture · 🧠 Toujours en apprentissage continu**
 
-<br><br>
+</div>
 
-## 📱 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-alkhatib-info)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@alexalkhatib)
-[![My Portfolio](https://img.shields.io/badge/My-Portfolio-red)](https://alexalkhatib.github.io/)
-
-<br><br>
+<img src="assets/neon-divider.svg" width="100%" alt=""/>
 
 ## 💻 Tech Stack
 
-### 🖥️ Langages de programmation et scripting
+<h3>🖥️ Langages de programmation et scripting</h3>
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -59,9 +72,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-<br>
-
-### 🌐 Développement Frontend
+<h3>🌐 Développement Frontend</h3>
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -72,9 +83,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white)
 
-<br>
-
-### ⚙️ Développement Backend et API
+<h3>⚙️ Développement Backend et API</h3>
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
@@ -86,9 +95,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 
-<br>
-
-### 🤖 Intelligence Artificielle, Machine Learning et Data Science
+<h3>🤖 Intelligence Artificielle, Machine Learning et Data Science</h3>
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
@@ -102,9 +109,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 
-<br>
-
-### 🗄️ Bases de données et persistance
+<h3>🗄️ Bases de données et persistance</h3>
 
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -113,9 +118,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
 
-<br>
-
-### ☁️ Cloud, Hébergement et Déploiement
+<h3>☁️ Cloud, Hébergement et Déploiement</h3>
 
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
@@ -123,9 +126,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=for-the-badge&logo=glitch&logoColor=white)
 
-<br>
-
-### 🔧 DevOps, CI/CD et Infrastructure
+<h3>🔧 DevOps, CI/CD et Infrastructure</h3>
 
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
@@ -135,9 +136,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
 
-<br>
-
-### 📦 Gestion des dépendances et Build Tools
+<h3>📦 Gestion des dépendances et Build Tools</h3>
 
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
@@ -146,9 +145,7 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
 
-<br>
-
-### 🧪 Tests, Qualité et API
+<h3>🧪 Tests, Qualité et API</h3>
 
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
@@ -156,58 +153,66 @@ J’aime comprendre les systèmes en profondeur et proposer de nouvelles solutio
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
 
-<br>
-
-### 🔀 Versioning et Collaboration
+<h3>🔀 Versioning et Collaboration</h3>
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
 
-<br>
-
-### 📊 Business Intelligence et Visualisation
+<h3>📊 Business Intelligence et Visualisation</h3>
 
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 
-<br>
-
-### 📋 Gestion de projet et Méthodologies
+<h3>📋 Gestion de projet et Méthodologies</h3>
 
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
 
-<br>
-
-### 🛠️ Outils et Environnements
+<h3>🛠️ Outils et Environnements</h3>
 
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 
-<br><br>
+<img src="assets/neon-divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=AlexAlkhatib&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+<div align="center">
 
-![](https://streak-stats.demolab.com/?user=AlexAlkhatib&theme=dark&hide_border=false)<br/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=AlexAlkhatib&hide_border=true&include_all_commits=false&count_private=false&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7&icon_color=2E9BFF" alt="Statistiques GitHub d'Alex Alkhatib"/>
+<img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AlexAlkhatib&layout=compact&langs_count=8&hide_border=true&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7" alt="Langages les plus utilisés"/>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AlexAlkhatib&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/><br/>
 
-<br><br>
+<img width="60%" src="https://streak-stats.demolab.com/?user=AlexAlkhatib&hide_border=true&background=06122B&stroke=12325C&ring=66D9FF&fire=2E9BFF&currStreakNum=FFFFFF&currStreakLabel=66D9FF&sideNums=FFFFFF&sideLabels=D6E6F7&dates=7A93B0" alt="Série de contributions"/>
+
+</div>
 
 ## 🏆 GitHub Trophies
 
-[![GitHub Trophies](https://trophy.ryglcloud.net/?username=AlexAlkhatib)](https://github.com/ryo-ma/github-profile-trophy)
+<div align="center">
 
-<br><br>
+[![GitHub Trophies](https://trophy.ryglcloud.net/?username=AlexAlkhatib&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
----
+## ✍️ Random Dev Quote
 
-![Profile Views](https://komarev.com/ghpvc/?username=AlexAlkhatib&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+<div align="center">
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+</div>
+
+<img src="assets/neon-divider.svg" width="100%" alt=""/>
+
+<div align="center">
+
+<br/>
+
+⭐️ Merci de votre visite — n'hésitez pas à explorer mes dépôts.
+
+</div>
