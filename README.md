@@ -1,9 +1,3 @@
-# ═══════════════════════════════════════════════════════════════════════════
-# ALEX ALKHATIB · PROFILE README — ÉDITION NÉON BLEU
-# Palette : bleu électrique #0066FF · azur #2E9BFF · bleu glacé #66D9FF
-# Fond : nuit bleue #06122B
-# ═══════════════════════════════════════════════════════════════════════════
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06122B,40:0A5CFF,100:66D9FF&height=230&section=header&text=Alex%20Alkhatib&fontSize=72&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Alex Alkhatib"/>
@@ -225,6 +219,6 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 <br/>
 
-⭐️ Merci de votre visite — n'hésitez pas à explorer mes dépôts.
+⭐️ Merci de votre visite - n'hésitez pas à explorer mes dépôts.
 
 </div>
