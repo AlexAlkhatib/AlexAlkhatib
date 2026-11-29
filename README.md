@@ -1,8 +1,8 @@
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     ALEX ALKHATIB · PROFILE README — ÉDITION NÉON BLEU
-     Palette : bleu électrique #0066FF · azur #2E9BFF · bleu glacé #66D9FF
-     Fond : nuit bleue #06122B
-     ═══════════════════════════════════════════════════════════════════════════ -->
+# ═══════════════════════════════════════════════════════════════════════════
+# ALEX ALKHATIB · PROFILE README — ÉDITION NÉON BLEU
+# Palette : bleu électrique #0066FF · azur #2E9BFF · bleu glacé #66D9FF
+# Fond : nuit bleue #06122B
+# ═══════════════════════════════════════════════════════════════════════════
 
 <div align="center">
 
@@ -61,7 +61,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 ## 💻 Tech Stack
 
-<h3>🖥️ Langages de programmation et scripting</h3>
+### 🖥️ Langages de programmation et scripting
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -74,7 +74,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-<h3>🌐 Développement Frontend</h3>
+### 🌐 Développement Frontend
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -85,7 +85,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white)
 
-<h3>⚙️ Développement Backend et API</h3>
+### ⚙️ Développement Backend et API
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
@@ -97,7 +97,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 
-<h3>🤖 Intelligence Artificielle, Machine Learning et Data Science</h3>
+### 🤖 Intelligence Artificielle, Machine Learning et Data Science
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
@@ -111,7 +111,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 
-<h3>🗄️ Bases de données et persistance</h3>
+### 🗄️ Bases de données et persistance
 
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -120,7 +120,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
 
-<h3>☁️ Cloud, Hébergement et Déploiement</h3>
+### ☁️ Cloud, Hébergement et Déploiement
 
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
@@ -128,7 +128,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=for-the-badge&logo=glitch&logoColor=white)
 
-<h3>🔧 DevOps, CI/CD et Infrastructure</h3>
+### 🔧 DevOps, CI/CD et Infrastructure
 
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
@@ -138,7 +138,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
 
-<h3>📦 Gestion des dépendances et Build Tools</h3>
+### 📦 Gestion des dépendances et Build Tools
 
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
@@ -147,7 +147,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
 
-<h3>🧪 Tests, Qualité et API</h3>
+### 🧪 Tests, Qualité et API
 
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
@@ -155,25 +155,25 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
 
-<h3>🔀 Versioning et Collaboration</h3>
+### 🔀 Versioning et Collaboration
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
 
-<h3>📊 Business Intelligence et Visualisation</h3>
+### 📊 Business Intelligence et Visualisation
 
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 
-<h3>📋 Gestion de projet et Méthodologies</h3>
+### 📋 Gestion de projet et Méthodologies
 
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
 
-<h3>🛠️ Outils et Environnements</h3>
+### 🛠️ Outils et Environnements
 
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
@@ -184,11 +184,11 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=AlexAlkhatib&hide_border=true&include_all_commits=false&count_private=false&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7&icon_color=2E9BFF" width="75%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.shion.dev/api?username=AlexAlkhatib&hide_border=true&include_all_commits=false&count_private=false&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7&icon_color=2E9BFF" width="80%" alt="GitHub Stats"/>
 
-<br/><br/>
+<br/>
 
-<table border="0" width="100%">
+<table border="0" width="90%">
 <tr>
 <td width="50%" align="center">
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AlexAlkhatib&layout=compact&langs_count=8&hide_border=true&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7" width="100%" alt="Top Languages"/>
@@ -200,6 +200,8 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 </table>
 
 </div>
+
+<img src="assets/neon-divider.svg" width="100%" alt=""/>
 
 ## 🏆 GitHub Trophies
 
@@ -223,6 +225,6 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 <br/>
 
-⭐️ Merci de votre visite - n'hésitez pas à explorer mes dépôts.
+⭐️ Merci de votre visite — n'hésitez pas à explorer mes dépôts.
 
 </div>
