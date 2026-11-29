@@ -11,8 +11,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=AlexAlkhatib&label=Vues%20du%20profil&color=0066FF&style=for-the-badge" alt="Vues du profil"/>
-
 </div>
 
 <img src="assets/neon-divider.svg" width="100%" alt=""/>
