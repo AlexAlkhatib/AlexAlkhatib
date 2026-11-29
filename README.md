@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06122B,40:0A5CFF,100:66D9FF&height=230&section=header&text=Alex%20Alkhatib&fontSize=72&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Alex Alkhatib"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://alexalkhatib.github.io"><img src="https://img.shields.io/badge/Portfolio-%230066FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/alex-alkhatib-info"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
