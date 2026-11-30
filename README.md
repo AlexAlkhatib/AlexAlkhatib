@@ -2,14 +2,11 @@
 
 <img src="assets/alex_alkhatib_animation.svg" width="100%" alt="Alex Alkhatib"/>
 
-<img src="assets/alex_alkhatib_subtitle.svg" width="100%" alt="Ingénieur informatique · Ingénieur IA"/>
-
 <br/>
 
 <a href="https://alexalkhatib.github.io"><img src="https://img.shields.io/badge/Portfolio-%230066FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/alex-alkhatib-info"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://youtube.com/@alexalkhatib"><img src="https://img.shields.io/badge/YouTube-%230A84FF?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://github.com/AlexAlkhatib"><img src="https://img.shields.io/badge/GitHub-%2366D9FF?style=for-the-badge&logo=github&logoColor=%2306101F" alt="GitHub"/></a>
 
 <br/>
 
