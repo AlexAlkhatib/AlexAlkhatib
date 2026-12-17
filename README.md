@@ -6,7 +6,7 @@
 
 <a href="https://alexalkhatib.github.io"><img src="https://img.shields.io/badge/Portfolio-%230066FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/alex-alkhatib-info"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://youtube.com/@alexalkhatib"><img src="https://img.shields.io/badge/YouTube-%230A84FF?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="mailto:alex.alkhatib@outlook.com"><img src="https://img.shields.io/badge/Email-%230A84FF?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
 
 <br/>
 
