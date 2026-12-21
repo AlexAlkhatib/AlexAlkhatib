@@ -175,7 +175,7 @@ J'aime comprendre les systèmes en profondeur et proposer de nouvelles solutions
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AlexAlkhatib&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7&icon_color=2E9BFF" width="80%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=AlexAlkhatib&show_icons=true&hide_border=true&count_private=false&include_all_commits=false&bg_color=06122B&title_color=66D9FF&text_color=D6E6F7&icon_color=2E9BFF" width="80%" alt="GitHub Stats"/>
 
 <br/>
 
